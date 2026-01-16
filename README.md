@@ -79,7 +79,7 @@ cd alurabooks
 
 3. Abra o arquivo `index.html` no navegador de sua preferência
 
-Ou simplesmente acesse o projeto hospedado: [Link da Demo](#)
+Ou simplesmente acesse o projeto hospedado: https://jonasnunees.github.io/alurabooks/
 
 ## 📚 Aprendizados
 
